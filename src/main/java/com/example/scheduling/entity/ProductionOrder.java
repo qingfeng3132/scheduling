@@ -1,9 +1,11 @@
 package com.example.scheduling.entity;
 
 import com.baomidou.mybatisplus.annotation.*;
+import com.example.scheduling.common.enums.OrderStatus;
 import lombok.Data;
 
 import java.time.LocalDateTime;
+
 
 @Data
 @TableName("production_order")
@@ -15,7 +17,7 @@ public class ProductionOrder {
     private Integer quantity;
     private LocalDateTime dueDate;
     private Integer priority;
-    private Integer status;
+    private OrderStatus status;
 
     @TableLogic
     private Integer deleted;
